@@ -1,0 +1,565 @@
+﻿
+> tatto@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.2.1 (Turbopack)
+
+  Creating an optimized production build ...
+npm : 
+At line:1 char:1
++ npm run build 2>&1 | Out-File -FilePath build_errors.txt -Encoding ut ...
++ ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+> Build error occurred
+Error: Turbopack build failed with 19 errors:
+./src/app/booking/page.tsx:14:1
+Module not found: Can't resolve '@/components/ui/form'
+  [90m12 |[0m [36mimport[0m { cn } [36mfrom[0m [32m"@/lib/utils"[0m
+  [90m13 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+[31m[1m>[0m [90m14 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m15 |[0m   [33mForm[0m,
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m16 |[0m   [33mFormControl[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m17 |[0m   [33mFormDescription[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m18 |[0m   [33mFormField[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m19 |[0m   [33mFormItem[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^[0m
+[31m[1m>[0m [90m20 |[0m   [33mFormLabel[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m21 |[0m   [33mFormMessage[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m22 |[0m } [36mfrom[0m [32m"@/components/ui/form"[0m
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m23 |[0m [36mimport[0m { [33mInput[0m } [36mfrom[0m [32m"@/components/ui/input"[0m
+  [90m24 |[0m [36mimport[0m { [33mTextarea[0m } [36mfrom[0m [32m"@/components/ui/textarea"[0m
+  [90m25 |[0m [36mimport[0m {
+
+Import map: aliased to relative './src/components/ui/form' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/booking/page.tsx [Client Component Browser]
+    ./src/app/booking/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/booking/page.tsx [Client Component SSR]
+    ./src/app/booking/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/booking/page.tsx:31:1
+Module not found: Can't resolve '@/components/ui/select'
+  [90m29 |[0m } [36mfrom[0m [32m"@/components/ui/popover"[0m
+  [90m30 |[0m [36mimport[0m { [33mCalendar[0m } [36mfrom[0m [32m"@/components/ui/calendar"[0m
+[31m[1m>[0m [90m31 |[0m [36mimport[0m {
+  [90m   |[0m [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m32 |[0m   [33mSelect[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^[0m
+[31m[1m>[0m [90m33 |[0m   [33mSelectContent[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m34 |[0m   [33mSelectItem[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m35 |[0m   [33mSelectTrigger[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m36 |[0m   [33mSelectValue[0m,
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m37 |[0m } [36mfrom[0m [32m"@/components/ui/select"[0m
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m38 |[0m
+  [90m39 |[0m [36mconst[0m formSchema = z.object({
+  [90m40 |[0m   name: z.string().min([35m2[0m, {
+
+Import map: aliased to relative './src/components/ui/select' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/booking/page.tsx [Client Component Browser]
+    ./src/app/booking/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/booking/page.tsx [Client Component SSR]
+    ./src/app/booking/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./src/app/contact/page.tsx:5:1
+Export Facebook doesn't exist in target module
+  [90m3 |[0m [36mimport[0m * [36mas[0m [33mReact[0m [36mfrom[0m [32m"react"[0m
+  [90m4 |[0m [36mimport[0m { motion } [36mfrom[0m [32m"framer-motion"[0m
+[31m[1m>[0m [90m5 |[0m [36mimport[0m { [33mMail[0m, [33mPhone[0m, [33mMapPin[0m, [33mInstagram[0m, 
+[33mFacebook[0m, [33mTwitter[0m, [33mSend[0m, [33mClock[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m  |[0m 
+[31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m6 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m7 |[0m [36mimport[0m { [33mInput[0m } [36mfrom[0m [32m"@/components/ui/input"[0m
+  [90m8 |[0m [36mimport[0m { [33mTextarea[0m } [36mfrom[0m [32m"@/components/ui/textarea"[0m
+
+The export Facebook was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] 
+(ecmascript).
+Did you mean to import Webhook?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/contact/page.tsx [Client Component Browser]
+    ./src/app/contact/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/contact/page.tsx [Client Component SSR]
+    ./src/app/contact/page.tsx [Server Component]
+
+
+./src/app/contact/page.tsx:5:1
+Export Facebook doesn't exist in target module
+  [90m3 |[0m [36mimport[0m * [36mas[0m [33mReact[0m [36mfrom[0m [32m"react"[0m
+  [90m4 |[0m [36mimport[0m { motion } [36mfrom[0m [32m"framer-motion"[0m
+[31m[1m>[0m [90m5 |[0m [36mimport[0m { [33mMail[0m, [33mPhone[0m, [33mMapPin[0m, [33mInstagram[0m, 
+[33mFacebook[0m, [33mTwitter[0m, [33mSend[0m, [33mClock[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m  |[0m 
+[31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m6 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m7 |[0m [36mimport[0m { [33mInput[0m } [36mfrom[0m [32m"@/components/ui/input"[0m
+  [90m8 |[0m [36mimport[0m { [33mTextarea[0m } [36mfrom[0m [32m"@/components/ui/textarea"[0m
+
+The export Facebook was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] 
+(ecmascript).
+Did you mean to import Webhook?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/contact/page.tsx [Client Component Browser]
+    ./src/app/contact/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/contact/page.tsx [Client Component SSR]
+    ./src/app/contact/page.tsx [Server Component]
+
+
+./src/components/footer.tsx:2:1
+Export Facebook doesn't exist in target module
+  [90m1 |[0m [36mimport[0m [33mLink[0m [36mfrom[0m [32m"next/link"[0m
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mFacebook[0m, [33mInstagram[0m, [33mTwitter[0m, [33mMail[0m, 
+[33mMapPin[0m, [33mPhone[0m, [33mSkull[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m
+  [90m4 |[0m [36mexport[0m [36mfunction[0m [33mFooter[0m() {
+  [90m5 |[0m   [36mconst[0m currentYear = [36mnew[0m [33mDate[0m().getFullYear()
+
+The export Facebook was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-rsc] 
+(ecmascript).
+Did you mean to import Webhook?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the 
+requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/components/footer.tsx
+    ./src/app/layout.tsx
+
+
+./src/app/artists/[id]/page.tsx:8:1
+Export Instagram doesn't exist in target module
+  [90m 6 |[0m [36mimport[0m { useParams } [36mfrom[0m [32m"next/navigation"[0m
+  [90m 7 |[0m [36mimport[0m { motion } [36mfrom[0m [32m"framer-motion"[0m
+[31m[1m>[0m [90m 8 |[0m [36mimport[0m { [33mInstagram[0m, [33mTwitter[0m, [33mArrowLeft[0m, 
+[33mStar[0m, [33mClock[0m, [33mHeart[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 9 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m10 |[0m [36mimport[0m { [33mCard[0m, [33mCardContent[0m } [36mfrom[0m [32m"@/components/ui/card"[0m
+  [90m11 |[0m
+
+The export Instagram was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] 
+(ecmascript).
+Did you mean to import Star?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/artists/[id]/page.tsx [Client Component Browser]
+    ./src/app/artists/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/artists/[id]/page.tsx [Client Component SSR]
+    ./src/app/artists/[id]/page.tsx [Server Component]
+
+
+./src/app/artists/[id]/page.tsx:8:1
+Export Instagram doesn't exist in target module
+  [90m 6 |[0m [36mimport[0m { useParams } [36mfrom[0m [32m"next/navigation"[0m
+  [90m 7 |[0m [36mimport[0m { motion } [36mfrom[0m [32m"framer-motion"[0m
+[31m[1m>[0m [90m 8 |[0m [36mimport[0m { [33mInstagram[0m, [33mTwitter[0m, [33mArrowLeft[0m, 
+[33mStar[0m, [33mClock[0m, [33mHeart[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 9 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m10 |[0m [36mimport[0m { [33mCard[0m, [33mCardContent[0m } [36mfrom[0m [32m"@/components/ui/card"[0m
+  [90m11 |[0m
+
+The export Instagram was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] 
+(ecmascript).
+Did you mean to import Star?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/artists/[id]/page.tsx [Client Component Browser]
+    ./src/app/artists/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/artists/[id]/page.tsx [Client Component SSR]
+    ./src/app/artists/[id]/page.tsx [Server Component]
+
+
+./src/app/artists/page.tsx:6:1
+Export Instagram doesn't exist in target module
+  [90m4 |[0m [36mimport[0m [33mLink[0m [36mfrom[0m [32m"next/link"[0m
+  [90m5 |[0m [36mimport[0m { motion } [36mfrom[0m [32m"framer-motion"[0m
+[31m[1m>[0m [90m6 |[0m [36mimport[0m { [33mInstagram[0m, [33mTwitter[0m, [33mExternalLink[0m, 
+[33mChevronRight[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m8 |[0m [36mimport[0m { [33mCard[0m, [33mCardContent[0m } [36mfrom[0m [32m"@/components/ui/card"[0m
+  [90m9 |[0m
+
+The export Instagram was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] 
+(ecmascript).
+Did you mean to import Star?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/artists/page.tsx [Client Component Browser]
+    ./src/app/artists/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/artists/page.tsx [Client Component SSR]
+    ./src/app/artists/page.tsx [Server Component]
+
+
+./src/app/artists/page.tsx:6:1
+Export Instagram doesn't exist in target module
+  [90m4 |[0m [36mimport[0m [33mLink[0m [36mfrom[0m [32m"next/link"[0m
+  [90m5 |[0m [36mimport[0m { motion } [36mfrom[0m [32m"framer-motion"[0m
+[31m[1m>[0m [90m6 |[0m [36mimport[0m { [33mInstagram[0m, [33mTwitter[0m, [33mExternalLink[0m, 
+[33mChevronRight[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m8 |[0m [36mimport[0m { [33mCard[0m, [33mCardContent[0m } [36mfrom[0m [32m"@/components/ui/card"[0m
+  [90m9 |[0m
+
+The export Instagram was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] 
+(ecmascript).
+Did you mean to import Star?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/artists/page.tsx [Client Component Browser]
+    ./src/app/artists/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/artists/page.tsx [Client Component SSR]
+    ./src/app/artists/page.tsx [Server Component]
+
+
+./src/app/contact/page.tsx:5:1
+Export Instagram doesn't exist in target module
+  [90m3 |[0m [36mimport[0m * [36mas[0m [33mReact[0m [36mfrom[0m [32m"react"[0m
+  [90m4 |[0m [36mimport[0m { motion } [36mfrom[0m [32m"framer-motion"[0m
+[31m[1m>[0m [90m5 |[0m [36mimport[0m { [33mMail[0m, [33mPhone[0m, [33mMapPin[0m, [33mInstagram[0m, 
+[33mFacebook[0m, [33mTwitter[0m, [33mSend[0m, [33mClock[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m  |[0m 
+[31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m6 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m7 |[0m [36mimport[0m { [33mInput[0m } [36mfrom[0m [32m"@/components/ui/input"[0m
+  [90m8 |[0m [36mimport[0m { [33mTextarea[0m } [36mfrom[0m [32m"@/components/ui/textarea"[0m
+
+The export Instagram was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] 
+(ecmascript).
+Did you mean to import Star?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/contact/page.tsx [Client Component Browser]
+    ./src/app/contact/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/contact/page.tsx [Client Component SSR]
+    ./src/app/contact/page.tsx [Server Component]
+
+
+./src/app/contact/page.tsx:5:1
+Export Instagram doesn't exist in target module
+  [90m3 |[0m [36mimport[0m * [36mas[0m [33mReact[0m [36mfrom[0m [32m"react"[0m
+  [90m4 |[0m [36mimport[0m { motion } [36mfrom[0m [32m"framer-motion"[0m
+[31m[1m>[0m [90m5 |[0m [36mimport[0m { [33mMail[0m, [33mPhone[0m, [33mMapPin[0m, [33mInstagram[0m, 
+[33mFacebook[0m, [33mTwitter[0m, [33mSend[0m, [33mClock[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m  |[0m 
+[31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m6 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m7 |[0m [36mimport[0m { [33mInput[0m } [36mfrom[0m [32m"@/components/ui/input"[0m
+  [90m8 |[0m [36mimport[0m { [33mTextarea[0m } [36mfrom[0m [32m"@/components/ui/textarea"[0m
+
+The export Instagram was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] 
+(ecmascript).
+Did you mean to import Star?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/contact/page.tsx [Client Component Browser]
+    ./src/app/contact/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/contact/page.tsx [Client Component SSR]
+    ./src/app/contact/page.tsx [Server Component]
+
+
+./src/components/footer.tsx:2:1
+Export Instagram doesn't exist in target module
+  [90m1 |[0m [36mimport[0m [33mLink[0m [36mfrom[0m [32m"next/link"[0m
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mFacebook[0m, [33mInstagram[0m, [33mTwitter[0m, [33mMail[0m, 
+[33mMapPin[0m, [33mPhone[0m, [33mSkull[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m
+  [90m4 |[0m [36mexport[0m [36mfunction[0m [33mFooter[0m() {
+  [90m5 |[0m   [36mconst[0m currentYear = [36mnew[0m [33mDate[0m().getFullYear()
+
+The export Instagram was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-rsc] 
+(ecmascript).
+Did you mean to import Star?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the 
+requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/components/footer.tsx
+    ./src/app/layout.tsx
+
+
+./src/app/artists/[id]/page.tsx:8:1
+Export Twitter doesn't exist in target module
+  [90m 6 |[0m [36mimport[0m { useParams } [36mfrom[0m [32m"next/navigation"[0m
+  [90m 7 |[0m [36mimport[0m { motion } [36mfrom[0m [32m"framer-motion"[0m
+[31m[1m>[0m [90m 8 |[0m [36mimport[0m { [33mInstagram[0m, [33mTwitter[0m, [33mArrowLeft[0m, 
+[33mStar[0m, [33mClock[0m, [33mHeart[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 9 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m10 |[0m [36mimport[0m { [33mCard[0m, [33mCardContent[0m } [36mfrom[0m [32m"@/components/ui/card"[0m
+  [90m11 |[0m
+
+The export Twitter was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] 
+(ecmascript).
+Did you mean to import Timer?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/artists/[id]/page.tsx [Client Component Browser]
+    ./src/app/artists/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/artists/[id]/page.tsx [Client Component SSR]
+    ./src/app/artists/[id]/page.tsx [Server Component]
+
+
+./src/app/artists/[id]/page.tsx:8:1
+Export Twitter doesn't exist in target module
+  [90m 6 |[0m [36mimport[0m { useParams } [36mfrom[0m [32m"next/navigation"[0m
+  [90m 7 |[0m [36mimport[0m { motion } [36mfrom[0m [32m"framer-motion"[0m
+[31m[1m>[0m [90m 8 |[0m [36mimport[0m { [33mInstagram[0m, [33mTwitter[0m, [33mArrowLeft[0m, 
+[33mStar[0m, [33mClock[0m, [33mHeart[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 9 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m10 |[0m [36mimport[0m { [33mCard[0m, [33mCardContent[0m } [36mfrom[0m [32m"@/components/ui/card"[0m
+  [90m11 |[0m
+
+The export Twitter was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] 
+(ecmascript).
+Did you mean to import Timer?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/artists/[id]/page.tsx [Client Component Browser]
+    ./src/app/artists/[id]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/artists/[id]/page.tsx [Client Component SSR]
+    ./src/app/artists/[id]/page.tsx [Server Component]
+
+
+./src/app/artists/page.tsx:6:1
+Export Twitter doesn't exist in target module
+  [90m4 |[0m [36mimport[0m [33mLink[0m [36mfrom[0m [32m"next/link"[0m
+  [90m5 |[0m [36mimport[0m { motion } [36mfrom[0m [32m"framer-motion"[0m
+[31m[1m>[0m [90m6 |[0m [36mimport[0m { [33mInstagram[0m, [33mTwitter[0m, [33mExternalLink[0m, 
+[33mChevronRight[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m8 |[0m [36mimport[0m { [33mCard[0m, [33mCardContent[0m } [36mfrom[0m [32m"@/components/ui/card"[0m
+  [90m9 |[0m
+
+The export Twitter was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] 
+(ecmascript).
+Did you mean to import Timer?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/artists/page.tsx [Client Component Browser]
+    ./src/app/artists/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/artists/page.tsx [Client Component SSR]
+    ./src/app/artists/page.tsx [Server Component]
+
+
+./src/app/artists/page.tsx:6:1
+Export Twitter doesn't exist in target module
+  [90m4 |[0m [36mimport[0m [33mLink[0m [36mfrom[0m [32m"next/link"[0m
+  [90m5 |[0m [36mimport[0m { motion } [36mfrom[0m [32m"framer-motion"[0m
+[31m[1m>[0m [90m6 |[0m [36mimport[0m { [33mInstagram[0m, [33mTwitter[0m, [33mExternalLink[0m, 
+[33mChevronRight[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m7 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m8 |[0m [36mimport[0m { [33mCard[0m, [33mCardContent[0m } [36mfrom[0m [32m"@/components/ui/card"[0m
+  [90m9 |[0m
+
+The export Twitter was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] 
+(ecmascript).
+Did you mean to import Timer?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/artists/page.tsx [Client Component Browser]
+    ./src/app/artists/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/artists/page.tsx [Client Component SSR]
+    ./src/app/artists/page.tsx [Server Component]
+
+
+./src/app/contact/page.tsx:5:1
+Export Twitter doesn't exist in target module
+  [90m3 |[0m [36mimport[0m * [36mas[0m [33mReact[0m [36mfrom[0m [32m"react"[0m
+  [90m4 |[0m [36mimport[0m { motion } [36mfrom[0m [32m"framer-motion"[0m
+[31m[1m>[0m [90m5 |[0m [36mimport[0m { [33mMail[0m, [33mPhone[0m, [33mMapPin[0m, [33mInstagram[0m, 
+[33mFacebook[0m, [33mTwitter[0m, [33mSend[0m, [33mClock[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m  |[0m 
+[31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m6 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m7 |[0m [36mimport[0m { [33mInput[0m } [36mfrom[0m [32m"@/components/ui/input"[0m
+  [90m8 |[0m [36mimport[0m { [33mTextarea[0m } [36mfrom[0m [32m"@/components/ui/textarea"[0m
+
+The export Twitter was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-client] 
+(ecmascript).
+Did you mean to import Timer?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/contact/page.tsx [Client Component Browser]
+    ./src/app/contact/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/contact/page.tsx [Client Component SSR]
+    ./src/app/contact/page.tsx [Server Component]
+
+
+./src/app/contact/page.tsx:5:1
+Export Twitter doesn't exist in target module
+  [90m3 |[0m [36mimport[0m * [36mas[0m [33mReact[0m [36mfrom[0m [32m"react"[0m
+  [90m4 |[0m [36mimport[0m { motion } [36mfrom[0m [32m"framer-motion"[0m
+[31m[1m>[0m [90m5 |[0m [36mimport[0m { [33mMail[0m, [33mPhone[0m, [33mMapPin[0m, [33mInstagram[0m, 
+[33mFacebook[0m, [33mTwitter[0m, [33mSend[0m, [33mClock[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m  |[0m 
+[31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m6 |[0m [36mimport[0m { [33mButton[0m } [36mfrom[0m [32m"@/components/ui/button"[0m
+  [90m7 |[0m [36mimport[0m { [33mInput[0m } [36mfrom[0m [32m"@/components/ui/input"[0m
+  [90m8 |[0m [36mimport[0m { [33mTextarea[0m } [36mfrom[0m [32m"@/components/ui/textarea"[0m
+
+The export Twitter was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-ssr] 
+(ecmascript).
+Did you mean to import Timer?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/contact/page.tsx [Client Component Browser]
+    ./src/app/contact/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/contact/page.tsx [Client Component SSR]
+    ./src/app/contact/page.tsx [Server Component]
+
+
+./src/components/footer.tsx:2:1
+Export Twitter doesn't exist in target module
+  [90m1 |[0m [36mimport[0m [33mLink[0m [36mfrom[0m [32m"next/link"[0m
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mFacebook[0m, [33mInstagram[0m, [33mTwitter[0m, [33mMail[0m, 
+[33mMapPin[0m, [33mPhone[0m, [33mSkull[0m } [36mfrom[0m [32m"lucide-react"[0m
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m
+  [90m4 |[0m [36mexport[0m [36mfunction[0m [33mFooter[0m() {
+  [90m5 |[0m   [36mconst[0m currentYear = [36mnew[0m [33mDate[0m().getFullYear()
+
+The export Twitter was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.js [app-rsc] 
+(ecmascript).
+Did you mean to import Timer?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the 
+requested export doesn't exist.
+
+Import trace:
+  Server Component:
+    ./src/components/footer.tsx
+    ./src/app/layout.tsx
+
+
+    at <unknown> (./src/app/booking/page.tsx:14:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/booking/page.tsx:31:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./src/app/contact/page.tsx:5:1)
+    at <unknown> (./src/app/contact/page.tsx:5:1)
+    at <unknown> (./src/components/footer.tsx:2:1)
+    at <unknown> (./src/app/artists/[id]/page.tsx:8:1)
+    at <unknown> (./src/app/artists/[id]/page.tsx:8:1)
+    at <unknown> (./src/app/artists/page.tsx:6:1)
+    at <unknown> (./src/app/artists/page.tsx:6:1)
+    at <unknown> (./src/app/contact/page.tsx:5:1)
+    at <unknown> (./src/app/contact/page.tsx:5:1)
+    at <unknown> (./src/components/footer.tsx:2:1)
+    at <unknown> (./src/app/artists/[id]/page.tsx:8:1)
+    at <unknown> (./src/app/artists/[id]/page.tsx:8:1)
+    at <unknown> (./src/app/artists/page.tsx:6:1)
+    at <unknown> (./src/app/artists/page.tsx:6:1)
+    at <unknown> (./src/app/contact/page.tsx:5:1)
+    at <unknown> (./src/app/contact/page.tsx:5:1)
+    at <unknown> (./src/components/footer.tsx:2:1)
